@@ -6,3 +6,5 @@ app_name: demo-notifier
 database: none
 description: 'Demo: receives demo-orders.created and tells the team about big orders'
 kind: worker
+
+#copier updated
